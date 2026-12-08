@@ -7,7 +7,7 @@
 
 <p align="center"><img src="faco.svg" alt="O que eu faço: processos no SE Suite, automações com n8n e webhooks, dados em PostgreSQL e MySQL, telas em HTML, CSS, JavaScript e TypeScript." width="100%"></p>
 
-<p align="center"><img src="ferramentas.svg" alt="Ferramentas: SE Suite, n8n, webhooks, APIs REST, PostgreSQL, MySQL, SQL, Python, HTML, CSS, JavaScript, TypeScript, Node.js, Docker, Git e Linux." width="100%"></p>
+<p align="center"><img src="ferramentas.svg" alt="Ferramentas: SE Suite, n8n, webhooks, APIs REST, PostgreSQL, MySQL, SQL, Python, HTML, CSS, JavaScript, TypeScript, Node.js, Docker, Git e Linux. Na barra de espaço, a tecla de IA: Claude Code, DeepSeek e Gemini." width="100%"></p>
 
 <p align="center"><img src="projetos.svg" alt="Projetos feitos no trabalho. O código é privado." width="100%"></p>
 

@@ -21,4 +21,8 @@
   <img src="projeto4.svg" alt="P-04, primeira versão: Radar de falhas. Cruza as vulnerabilidades que atacantes já exploram (catálogo CISA KEV) com os sistemas que a empresa usa. Node.js e JavaScript. Código privado." width="49%">
 </p>
 
+<p align="center">
+  <img src="projeto5.svg" alt="P-05, primeira versão: Copa Fluxos. Workflow no estilo do SE Suite: processos em BPMN em que cada raia é uma equipe, formulários HTML cujas respostas decidem o caminho, modelagem pela tela e gestão de acessos. Node.js, JavaScript e bpmn-engine. Código privado." width="49%">
+</p>
+
 <p align="center"><img src="rodape.svg" alt="Obrigado pela visita" width="100%"></p>
